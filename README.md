@@ -1,5 +1,7 @@
 # lmicesync
 
+> **Status: retired.** LinuxMice's `lmice sync` (with GitDCY underneath) replaced it. The code stays here as it was; it gets no further work.
+
 Peer-to-peer auto-save and repository sync for the LinuxMice fleet.
 
 Work is lost when a machine dies or a repo is never committed. `lmicesync`
